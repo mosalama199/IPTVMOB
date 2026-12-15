@@ -1,0 +1,8 @@
+{
+  "appId": "com.simpleiptv.player",
+  "appName": "Simple IPTV Player",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
